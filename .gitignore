@@ -28,3 +28,5 @@
 # Ignorar directorios
 /build/
 /out/
+# Carpeta local de reasonix (adjuntos pegados)
+.reasonix/
